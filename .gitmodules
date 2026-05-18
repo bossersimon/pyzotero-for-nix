@@ -1,0 +1,3 @@
+[submodule "zotero-s2-api"]
+	path = zotero-s2-api
+	url = git@gits-15.sys.kth.se:nilsjor/zotero-s2-api.git
